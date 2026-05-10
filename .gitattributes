@@ -1,0 +1,5 @@
+git lfs track "*.csv"
+git lfs track "*.pt"
+git lfs track "*.pth"
+git lfs track "*.h5"
+git lfs track "*.npz"
